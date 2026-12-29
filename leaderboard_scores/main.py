@@ -554,6 +554,22 @@ strs += [[
             'score': 69.4
         }
     ],
+    [
+        '''                       <tr>
+                       <td>
+                          <p>{rank}</p>
+                          <span class="date label label-default">Dec 29, 2026</span>
+                       </td>
+                              <td style="word-break:break-word;">
+                                <a class="link" href="https://github.com/Affect-Dynamics/ilk-bright">Meridian</a>
+                                <p style="font-size: 15;"> <i> Affect Dynamics </i> </p>
+                              </td>
+                       <td><b>29.0</b></td>
+                    </tr>''',
+        {
+            'score': 29.0
+        }
+    ]
 ]
 strs = sorted(strs,key=lambda x:x[1]['score'],reverse=True)
 print(len(strs))
