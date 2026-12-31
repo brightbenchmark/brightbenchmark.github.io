@@ -569,6 +569,22 @@ strs += [[
         {
             'score': 29.0
         }
+    ],
+    [
+        '''                       <tr>
+                       <td>
+                          <p>{rank}</p>
+                          <span class="date label label-default">Dec 31, 2026</span>
+                       </td>
+                              <td style="word-break:break-word;">
+                                <a class="link" href="https://github.com/kenqia/bright-pi030-reproduction/tree/00178e2109327d19b4d1227ce84b07edeabaa210">PrismIR</a>
+                                <p style="font-size: 15;"> <i> Zhejiang University </i> </p>
+                              </td>
+                       <td><b>75.6</b></td>
+                    </tr>''',
+        {
+            'score': 75.6
+        }
     ]
 ]
 strs = sorted(strs,key=lambda x:x[1]['score'],reverse=True)
